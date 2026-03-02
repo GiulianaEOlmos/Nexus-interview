@@ -1,0 +1,12 @@
+[submodule "services/contracts/lib/forge-std"]
+	path = services/contracts/lib/forge-std
+	url = https://github.com/foundry-rs/forge-std
+[submodule "services/contracts/lib/v2-core"]
+	path = services/contracts/lib/v2-core
+	url = https://github.com/Uniswap/v2-core
+[submodule "services/contracts/lib/v2-periphery"]
+	path = services/contracts/lib/v2-periphery
+	url = https://github.com/uniswap/v2-periphery
+[submodule "services/contracts/lib/openzeppelin-contracts"]
+	path = services/contracts/lib/openzeppelin-contracts
+	url = https://github.com/OpenZeppelin/openzeppelin-contracts
